@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+uploads/
+exports/
+storage/
+sample_docs/
+*.pdf
+*.jpg
+*.png
